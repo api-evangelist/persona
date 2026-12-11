@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Persona provides identity verification and fraud prevention APIs. Their platform allows businesses to verify the identity of their users through document verification, selfie checks, database verifications, and more.
+Persona provides identity verification and fraud prevention APIs, enabling businesses to securely confirm user identities through document verification, selfie checks, database verifications, and advanced risk assessments. Their platform supports a wide range of compliance requirements, offers customizable verification flows, and integrates with various data sources to deliver reliable, real‑time identity insights for fintech, banking, and other regulated industries.
 
 **Areas:** Fraud Prevention · Identity Verification · KYC
 
@@ -105,6 +105,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Persona Agentic Access](https://apis.io/agentic-access/persona/persona-agentic-access/)
 
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [GenericList](https://apis.io/schemas/persona/persona-generic-list/)
+- [GenericResource](https://apis.io/schemas/persona/persona-generic-resource/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Persona Context](https://apis.io/jsonld/persona/persona-context/)
+
 #### Collections (10)
 
 Postman and Open Collection request collections.
@@ -120,6 +133,31 @@ Postman and Open Collection request collections.
 - [Persona Accounts Webhooks API](https://apis.io/collections/persona/open-persona-webhooks-api/)
 - [Persona API](https://apis.io/collections/persona/open-withpersona/)
 
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Persona Accounts Api Phrasing Overlay](https://apis.io/overlays/persona/persona-accounts-api-phrasing-overlay/)
+- [Persona Cases Api Phrasing Overlay](https://apis.io/overlays/persona/persona-cases-api-phrasing-overlay/)
+- [Persona Devices Api Phrasing Overlay](https://apis.io/overlays/persona/persona-devices-api-phrasing-overlay/)
+- [Persona Documents Api Phrasing Overlay](https://apis.io/overlays/persona/persona-documents-api-phrasing-overlay/)
+- [Persona Events Api Phrasing Overlay](https://apis.io/overlays/persona/persona-events-api-phrasing-overlay/)
+- [Persona Importers Api Phrasing Overlay](https://apis.io/overlays/persona/persona-importers-api-phrasing-overlay/)
+- [Persona Inquiries Api Phrasing Overlay](https://apis.io/overlays/persona/persona-inquiries-api-phrasing-overlay/)
+- [Persona Inquiry Sessions Api Phrasing Overlay](https://apis.io/overlays/persona/persona-inquiry-sessions-api-phrasing-overlay/)
+- [Persona Lists Api Phrasing Overlay](https://apis.io/overlays/persona/persona-lists-api-phrasing-overlay/)
+- [Persona Reports Api Phrasing Overlay](https://apis.io/overlays/persona/persona-reports-api-phrasing-overlay/)
+- [Persona Transactions Api Phrasing Overlay](https://apis.io/overlays/persona/persona-transactions-api-phrasing-overlay/)
+- [Persona Verifications Api Phrasing Overlay](https://apis.io/overlays/persona/persona-verifications-api-phrasing-overlay/)
+- [Persona Webhooks Api Phrasing Overlay](https://apis.io/overlays/persona/persona-webhooks-api-phrasing-overlay/)
+- [Persona Workflows Api Phrasing Overlay](https://apis.io/overlays/persona/persona-workflows-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Persona API Rules](https://apis.io/rules/persona/persona-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -129,11 +167,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Persona Trust Center](https://apis.io/security/persona/persona-trust-center/)
 - [Persona Vulnerability Disclosure](https://apis.io/security/persona/persona-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Persona Plans Pricing](https://apis.io/plans/persona/persona-plans-pricing/)
+- [Persona Price Estimates](https://apis.io/plans/persona/persona-price-estimates/)
 
 #### Rate limits (1)
 
@@ -153,9 +192,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://withpersona.com/)
 - [Documentation](https://docs.withpersona.com/)
+- [Getting started](https://docs.withpersona.com/2026-09-29/api-reference/getting-started/llms.txt)
 - [Pricing](https://withpersona.com/pricing)
-- [Support](https://docs.withpersona.com/docs/support)
 - [Blog](https://withpersona.com/blog)
+- [Compliance](https://withpersona.com/)
 - [Terms of service](https://withpersona.com/legal/terms-of-service)
 - [Privacy policy](https://withpersona.com/legal/privacy-policy)
 - [GitHub](https://github.com/withpersona)
@@ -163,18 +203,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 49.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 28.9 |
+| Contract quality | 51.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 41.7 |
-| Access clarity | 53.9 |
+| Access clarity | 87.2 |
 
-**Agent readiness 32.2** — agent-ready
+**Agent readiness 47.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -182,7 +222,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -193,12 +233,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
