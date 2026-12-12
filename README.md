@@ -66,7 +66,7 @@
 
 Persona provides identity verification and fraud prevention APIs, enabling businesses to securely confirm user identities through document verification, selfie checks, database verifications, and advanced risk assessments. Their platform supports a wide range of compliance requirements, offers customizable verification flows, and integrates with various data sources to deliver reliable, real‑time identity insights for fintech, banking, and other regulated industries.
 
-**Areas:** Fraud Prevention · Identity Verification · KYC
+**Areas:** Fraud Prevention · Identity Verification · KYC · Verification · Compliance · API
 
 ## Persona on APIs.io
 
@@ -92,6 +92,12 @@ Everything profiled for Persona is published on APIs.io rather than in this repo
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Persona Webhooks](https://apis.io/asyncapis/persona/persona-webhooks/)
 
 #### MCP servers (1)
 
